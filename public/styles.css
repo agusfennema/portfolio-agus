@@ -335,6 +335,7 @@ h1, h2 {
 /* Estilo para los íconos dentro de los enlaces */
 #contacto i {
     margin-right: 10px; /* Espacio entre el ícono y el texto */
+    padding: 40px 0; /* Espaciado alrededor del contenido */
     font-size: 20px; /* Tamaño del ícono */
 }
 
